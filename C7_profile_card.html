@@ -1,0 +1,54 @@
+_<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Response profile card</title>
+  <style>
+    .cards{
+      width:500px;
+      margin:auto;
+      background-color: white;
+      border-radius:16px;
+      box-shadow: 1px 1px 1px grey;
+      display: flex;
+      align-items: center;
+    }
+    img{
+      height:120px;
+      width:120px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-right: 20px;
+    }
+    button{
+      background-color: blue;
+      color: aliceblue;
+      height:20px;
+    }
+    @media(max-width:667px){
+      .cards{
+        display:flex;
+        flex-direction:column;
+      }
+    
+    
+      
+    }
+  </style>
+</head>
+
+<body>
+  <div class="cards"> 
+    <div class="profile">
+    <img src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_640.png" alt="profile.png">
+    <h2>Ram Bezawada</h2>
+    </div>
+    <div class="papam">
+    <p>Hey There! I'm Ram Bezawada.I love to mynnnnnnnnnnself because i kike myself</p>
+    <button >Contact</button>
+    <button>Portfolio</button>
+    </div>
+  </div>
+</body>
+</html>

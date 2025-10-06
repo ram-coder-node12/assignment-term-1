@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      background-color: antiquewhite;
+    }
+    .container{
+      background-color: bisque;
+      height: 1000px;
+      width:1200px; 
+      display:grid;
+      grid-template-columns: repeat(4fr);
+      margin: auto;
+      
+      column-span:2;
+       column-gap: 10px;
+    }
+    .box{
+      /* height: 100px;
+      width: 100px; */
+      background-color: aliceblue;
+      border:1px solid black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     
+    }
+    #box1{
+      background-color: purple;
+      grid-column: 1/4;
+      grid-row:1;
+    }
+    #box2{
+      background-color: green;
+      grid-row:2/4;
+      grid-column:1;
+    }#box5{
+      background-color: black ;
+      grid-row:2/4;
+      grid-column:3;
+      
+    }
+    #box3{
+      background-color:blue;
+
+    }
+    #box4{
+      background-color:blue;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="box1" class="box"></div>
+    <div id="box2"class="box"></div>
+    <div id="box3"class="box"></div>
+    <div id="box4" class="box"></div>
+    <div id="box5" class="box"></div>
+  </div>
+</body>
+</html>
